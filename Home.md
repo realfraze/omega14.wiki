@@ -6,7 +6,7 @@
 
 ### Credits
 * Creator: Googolplexking
-* Source Code: https://github.com/x13machine/omega14 (outdated)
+* Source Code: https://github.com/realfraze/omega14 (outdated)
 
 ### Mail
 * When you join, you will sent your mail. 
